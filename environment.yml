@@ -1,0 +1,27 @@
+name: recon
+channels:
+  - pyg
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - scikit-learn
+  - tqdm
+  - pytorch
+  - pytorch-lightning
+  - torchvision
+  - pytorch-cuda
+  - pyg
+  - rdkit
+  - pip
+  - pip:
+      - e3nn
+      - escnn
+      - wandb
+      - torch-scatter
+      - torch-cluster
+

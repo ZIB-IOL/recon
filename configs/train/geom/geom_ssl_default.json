@@ -1,0 +1,52 @@
+{
+  "scratch_root": ".",
+  "seed": 0,
+  "debug": false,
+
+  "scheduler_type": "cosine",
+  "scheduler_factor": 0.1,
+  "scheduler_warmup_epochs": 5,
+
+  "path_dataset": "datasets/geom_rmsd1.5_n64_F3axes/canonicalization_benchmark",
+  "dataset_name": "gt_aligned",
+
+  "lr": 0.00008994061432555176,
+  "batch_sz": 128,
+  "pretrain_epochs": 600,
+  "num_layers": 6,
+  "norm": "instance",
+  "hidden_irreps": "180x0e + 60x1o + 16x2e + 8x3o",
+  "d_inv": 512,
+  "d_inv_proj": 512,
+  "d_eq": 512,
+  "hidden_dim_decoder": 1024,
+  "num_res_blocks": 4,
+  "dropout_prob": 0.0,
+  "loss_weight_pretrain": 3.613563191857944,
+  "loss_weight_group": 0.0,
+  "max_num_nodes": 29,
+
+  "encoder_checkpoint": null,
+  "n_neighbors": 25,
+  "pseudolabel_batch_size": 256,
+  "max_dataset_chunk": 2000,
+  "save_dataset": true,
+
+  "ssl_epochs": 150,
+  "ssl_lr": 0.00017030890731779103,
+  "ssl_batch_sz": 128,
+  "ssl_hidden_dim": 128,
+  "ssl_num_layers": 4,
+  "ssl_hidden_irreps": "50x0e + 32x1o + 8x2e + 4x3o",
+  "ssl_norm": "instance",
+  "ssl_loss_type": "mse",
+  "ssl_gamma_loss_weight": 500.0,
+  "grad_clip_norm": 1.0,
+
+  "train_phases": ["pretrain_phase", "pseudolabel_computation", "ssl_phase"],
+
+  "log_wandb": true,
+  "wandb_mode": "online",
+  "log_every": 50
+}
+

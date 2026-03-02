@@ -1,0 +1,36 @@
+{
+  "scratch_root": ".",
+  "seed": 0,
+  "debug": false,
+  "in_channels": 1,
+
+  "path_train": "datasets/mnist_processed/mnist6090_train.pkl",
+  "path_test": "datasets/mnist_processed/mnist6090_test.pkl",
+
+  "scheduler_type": "cosine",
+  "scheduler_factor": 0.1,
+  "scheduler_warmup_epochs": 5,
+
+  "lr": 0.01,
+  "batch_sz": 240,
+  "hidden_dim": 128,
+  "emb_dim": 128,
+  "pretrain_epochs": 700,
+  "checkpoint_path": null,
+  "load_full_model": false,
+
+  "n_nearest_neig": 25,
+  "estimator": "moments_outliers",
+
+  "lr_theta": 0.00013516119947378654,
+  "batch_sz_ssl": 128,
+  "emb_dim_theta": 128,
+  "hidden_dim_theta": 128,
+  "ssl_epochs": 600,
+  "gamma_loss_weight": 0.25,
+
+  "log_wandb": true,
+  "wandb_mode": "online",
+  "log_every": 50
+}
+

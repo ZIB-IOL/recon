@@ -1,0 +1,30 @@
+{
+  "name": "geom_rmsd1.5_n64_F3axes",
+  "seed": 0,
+  "scratch_root": ".",
+  "inputs": {
+    "summary_qm9_json": "datasets/rdkit_folder/summary_qm9.json"
+  },
+  "filters": {
+    "min_n_conformers": 64,
+    "max_n_conformers": null,
+    "rmsd_threshold_angstrom": 1.5
+  },
+  "graph_construction": {
+    "radius": 2.0,
+    "lmax_attr": 3
+  },
+  "augmentation": {
+    "matrix_fisher": {
+      "axes": ["x", "y", "z"],
+      "main_s": 100.0,
+      "other_s": 0.001
+    }
+  },
+  "outputs": {
+    "dataset_dir": "recon_reproduction/datasets/geom_rmsd1.5_n64_F3axes",
+    "canonicalization_benchmark_dir": "recon_reproduction/datasets/geom_rmsd1.5_n64_F3axes/canonicalization_benchmark",
+    "aligned_prefix": "gt_aligned"
+  }
+}
+

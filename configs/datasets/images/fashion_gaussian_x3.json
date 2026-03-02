@@ -1,0 +1,38 @@
+{
+  "name": "fashion_gaussian_x3",
+  "seed": 0,
+  "dataset": "fashion_mnist",
+  "scratch_root": ".",
+  "outputs": {
+    "train_pkl": "datasets/mnist_processed/fashion_gaussian_x3_train.pkl",
+    "test_pkl": "datasets/mnist_processed/fashion_gaussian_x3_test.pkl"
+  },
+  "distribution": {
+    "type": "gaussian_by_class",
+    "mean_deg": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0
+    },
+    "std_deg": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 32.0,
+      "4": 32.0,
+      "5": 32.0,
+      "6": 64.0,
+      "7": 64.0,
+      "8": 64.0,
+      "9": 64.0
+    }
+  }
+}
+

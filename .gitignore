@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs / tracking
+wandb/
+_papers/
+tensorboard/
+*.log
+
+# Outputs / checkpoints
+eval/
+saves/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+data/
+canon_benchmark_out/
+
+# Figures
+*.png
+*.pdf
+
+# OS / IDE
+.DS_Store
+.idea/
+*.swp
+*.swo

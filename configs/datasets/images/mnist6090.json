@@ -1,0 +1,30 @@
+{
+  "name": "mnist6090",
+  "seed": 0,
+  "dataset": "mnist",
+  "scratch_root": ".",
+  "inputs": {
+    "train_amat": "datasets/mnist/mnist_train.amat",
+    "test_amat": "datasets/mnist/mnist_test.amat"
+  },
+  "outputs": {
+    "train_pkl": "datasets/mnist_processed/mnist6090_train.pkl",
+    "test_pkl": "datasets/mnist_processed/mnist6090_test.pkl"
+  },
+  "distribution": {
+    "type": "uniform_by_class",
+    "theta_deg": {
+      "0": 60.0,
+      "1": 60.0,
+      "2": 60.0,
+      "3": 60.0,
+      "4": 60.0,
+      "5": 90.0,
+      "6": 90.0,
+      "7": 90.0,
+      "8": 90.0,
+      "9": 90.0
+    }
+  }
+}
+
