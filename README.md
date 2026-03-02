@@ -1,4 +1,23 @@
-# [ICLR'26] RECON - Minimal reproduction codebase
+# [ICLR'26] RECON: Robust Symmetry Discovery via Explicit Canonical Orientation Normalization
+
+[**Alonso Urbano**](https://alonsourbano.com)<sup>1</sup>, [David W. Romero](https://www.davidwromero.xyz)<sup>2</sup>, [Max Zimmer](https://maxzimmer.org)<sup>1</sup>, [Sebastian Pokutta](https://www.pokutta.com)<sup>1,3</sup>
+
+<sup>1</sup> Zuse Institute Berlin (ZIB) &nbsp; <sup>2</sup> Cartesia AI &nbsp; <sup>3</sup> Technische Universität Berlin
+
+Minimal reproduction codebase for the paper.
+
+## Citation
+
+```bibtex
+@misc{urbano2026reconrobustsymmetrydiscovery,
+      title={RECON: Robust symmetry discovery via Explicit Canonical Orientation Normalization}, 
+      author={Alonso Urbano and David W. Romero and Max Zimmer and Sebastian Pokutta},
+      year={2026},
+      eprint={2505.13289},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG}
+}
+```
 
 ## Layout
 
